@@ -108,7 +108,7 @@ ${chartText}
     }),
   });
 
-  if (!upstream.ok || !upstream.body) {
+  if (!upstream.ok || !upstream.body) {     console.error('DeepSeek HTTP status:', upstream.status);
     return Response.json(
       { error: 'DeepSeek 调用失败，请检查密钥、余额和模型配置' },
       { status: 502 },
